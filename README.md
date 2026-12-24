@@ -1,26 +1,28 @@
 <p align="center">
   <img alt="" src="icon.svg" width="56" />
 </p>
-<h1 align="center">geisielmelo.github.io</h1>
+<h1 align="center">Geisiel Melo</h1>
 <p align="center">
-  Source code for <a href="https://geisielmelo.github.io">geisielmelo.github.io</a>, the light version of the portfolio of Geisiel Melo.
+  My portfolio on a single page, in plain HTML and CSS.
 </p>
 <p align="center">
-  <a href="https://geisielmelo.github.io"><b>Light version</b></a> ·
-  <a href="https://geisiel.com"><b>Full portfolio</b></a> ·
+  <a href="https://geisielmelo.github.io"><b>Open the site</b></a> ·
+  <a href="https://geisiel.com"><b>Portfolio</b></a> ·
   <a href="https://www.linkedin.com/in/geisiel"><b>LinkedIn</b></a>
 </p>
 
-I'm a full stack developer. I build websites, APIs and the integrations between them.
+<p align="center">
+  <img alt="The page, with my name and role on the left and a short text about me on the right" src="docs/preview.png" width="720" />
+</p>
 
-## 📄 What you will find
+It has a short introduction, where I have worked and some of the projects I took part in. Each project links to its own page on [geisiel.com](https://geisiel.com), the full portfolio, which is also available in Portuguese and Spanish.
 
-- **About:** who I am and how I like to work
-- **Experience:** where I have worked and what I did there
-- **Projects:** a selection of what I have built
+## How it works
 
-Anything you click takes you to [geisiel.com](https://geisiel.com), where each project has its own page and the site is also available in Portuguese and Spanish.
+The site has no JavaScript. It is one HTML file, one CSS file, three fonts and an icon, about 80 KB before compression. The fonts are in this repository, so opening the page makes no request to other sites.
 
-## 📝 License
+GitHub Pages publishes whatever is in the `main` branch. There is nothing to install or build: to see it on your computer, open `index.html` in a browser.
+
+## License
 
 [MIT](LICENSE)
